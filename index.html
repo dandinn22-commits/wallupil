@@ -38,9 +38,11 @@ document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&
 <meta property="og:description" content="תיק עבודות של חיפוי קירות: סרגלים, פלטות ותאורת לד. שלחו תמונה של הקיר וקבלו הצעת מחיר בוואטסאפ.">
 <meta property="og:image" content="https://wallupil.com/img/hidden-door.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500;700&family=Assistant:wght@400;500;600;700;800&display=swap">
+<link rel="preload" as="image" href="img/hero-m.webp" type="image/webp" media="(max-width:760px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero.webp" type="image/webp" media="(min-width:761px)" fetchpriority="high">
+<link rel="preload" href="fonts/assistant-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/frank-ruhl-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:"Assistant";font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/assistant-hebrew.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}@font-face{font-family:"Assistant";font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/assistant-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:"Frank Ruhl Libre";font-style:normal;font-weight:300 900;font-display:swap;src:url(fonts/frank-ruhl-hebrew.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}@font-face{font-family:"Frank Ruhl Libre";font-style:normal;font-weight:300 900;font-display:swap;src:url(fonts/frank-ruhl-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
 <style>
 /* Layout: an architect's portfolio. Big project spreads on warm white, black bands for decisions (CTA), gold only on the one action. RTL. */
 :root{
@@ -509,7 +511,7 @@ footer ul a:hover{color:var(--gold-deep)}
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5BCF6987" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <header class="site" lang="he" dir="rtl"><div class="wrap">
-  <a class="brand" href="#top" aria-label="WallUP IL, לראש העמוד"><img src="logo.png?v=3" alt="WallUP IL חיפוי קירות" width="900" height="240"></a>
+  <a class="brand" href="#top" aria-label="WallUP IL, לראש העמוד"><img src="logo.webp?v=4" alt="WallUP IL חיפוי קירות" width="900" height="240"></a>
   <nav class="main" id="nav" aria-label="ניווט ראשי">
     <a href="#work">תיק עבודות</a>
     <a href="#materials">חומרים וגוונים</a>
@@ -575,11 +577,11 @@ footer ul a:hover{color:var(--gold-deep)}
     </form>
   </div>
   <div class="hero-mosaic">
-    <figure><img src="img/hidden-door.jpg" alt="קיר סרגלים מחורצים בגוון חול עם דלת נסתרת" width="954" height="1600" fetchpriority="high"><figcaption>דלת נסתרת בקיר סרגלים</figcaption></figure>
-    <figure><img src="img/oak-tv.jpg" alt="קיר טלוויזיה מחופה סרגלי אלון עם תאורה ממוקדת" width="1400" height="1050"><figcaption>סרגלי אלון</figcaption></figure>
-    <figure><img src="img/bed-wall-2.jpg" alt="קיר מיטה מחופה פלטות וסרגלים עם פסי ניתוק ותאורת מסילה" width="1448" height="1086"><figcaption>קיר מיטה</figcaption></figure>
-    <figure class="m-only"><img src="img/p09.jpg" alt="קיר טלוויזיה עם פלטות, סרגלים ופסי לד אנכיים" width="1200" height="1600" loading="lazy"><figcaption>פסי לד אנכיים</figcaption></figure>
-    <figure class="m-only"><img src="img/p13.jpg" alt="סלון עם קיר סרגלים מאחורי הטלוויזיה" width="1200" height="1600" loading="lazy"><figcaption>קיר סרגלים בסלון</figcaption></figure>
+    <figure><img decoding="async" src="img/hidden-door.webp" srcset="img/hidden-door-s.webp 800w, img/hidden-door.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="קיר סרגלים מחורצים בגוון חול עם דלת נסתרת" width="954" height="1600"><figcaption>דלת נסתרת בקיר סרגלים</figcaption></figure>
+    <figure><img decoding="async" src="img/oak-tv.webp" srcset="img/oak-tv-s.webp 800w, img/oak-tv.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="קיר טלוויזיה מחופה סרגלי אלון עם תאורה ממוקדת" width="1400" height="1050"><figcaption>סרגלי אלון</figcaption></figure>
+    <figure><img decoding="async" src="img/bed-wall-2.webp" srcset="img/bed-wall-2-s.webp 800w, img/bed-wall-2.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="קיר מיטה מחופה פלטות וסרגלים עם פסי ניתוק ותאורת מסילה" width="1448" height="1086"><figcaption>קיר מיטה</figcaption></figure>
+    <figure class="m-only"><img src="img/p09.webp" srcset="img/p09-s.webp 800w, img/p09.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="קיר טלוויזיה עם פלטות, סרגלים ופסי לד אנכיים" width="1200" height="1600" loading="lazy"><figcaption>פסי לד אנכיים</figcaption></figure>
+    <figure class="m-only"><img src="img/p13.webp" srcset="img/p13-s.webp 800w, img/p13.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="סלון עם קיר סרגלים מאחורי הטלוויזיה" width="1200" height="1600" loading="lazy"><figcaption>קיר סרגלים בסלון</figcaption></figure>
   </div>
 </div></section>
 
@@ -597,7 +599,7 @@ footer ul a:hover{color:var(--gold-deep)}
 
   <div class="projects">
     <article class="project">
-      <figure class="p-media"><img src="img/hidden-door.jpg" alt="קיר סרגלים מחורצים בגוון חול עם דלת נסתרת בסלון" loading="lazy"></figure>
+      <figure class="p-media"><img src="img/hidden-door.webp" srcset="img/hidden-door-s.webp 800w, img/hidden-door.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="קיר סרגלים מחורצים בגוון חול עם דלת נסתרת בסלון" loading="lazy"></figure>
       <div class="p-copy">
         <div class="p-type">סלון · דירה</div>
         <h3>קיר סרגלים עם דלת נסתרת</h3>
@@ -608,7 +610,7 @@ footer ul a:hover{color:var(--gold-deep)}
     </article>
 
     <article class="project flip">
-      <figure class="p-media land"><img src="img/oak-tv.jpg" alt="קיר טלוויזיה מחופה סרגלי אלון עם תאורה ממוקדת" loading="lazy"></figure>
+      <figure class="p-media land"><img src="img/oak-tv.webp" srcset="img/oak-tv-s.webp 800w, img/oak-tv.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="קיר טלוויזיה מחופה סרגלי אלון עם תאורה ממוקדת" loading="lazy"></figure>
       <div class="p-copy">
         <div class="p-type">קיר טלוויזיה · סלון</div>
         <h3>קיר טלוויזיה בסרגלי אלון</h3>
@@ -619,7 +621,7 @@ footer ul a:hover{color:var(--gold-deep)}
     </article>
 
     <article class="project">
-      <figure class="p-media"><img src="img/p16.jpg" alt="חדר מלון מול הים עם קיר סרגלים בגוון אגוז מאחורי הטלוויזיה" loading="lazy"></figure>
+      <figure class="p-media"><img src="img/p16.webp" srcset="img/p16-s.webp 800w, img/p16.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="חדר מלון מול הים עם קיר סרגלים בגוון אגוז מאחורי הטלוויזיה" loading="lazy"></figure>
       <div class="p-copy">
         <div class="p-type">מלון · עסקים</div>
         <h3>חדר מלון מול הים</h3>
@@ -630,7 +632,7 @@ footer ul a:hover{color:var(--gold-deep)}
     </article>
 
     <article class="project flip">
-      <figure class="p-media land"><img src="img/p01.jpg" alt="בר ארוך באולם אירועים מחופה סרגלים שחורים" loading="lazy"></figure>
+      <figure class="p-media land"><img src="img/p01.webp" srcset="img/p01-s.webp 800w, img/p01.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="בר ארוך באולם אירועים מחופה סרגלים שחורים" loading="lazy"></figure>
       <div class="p-copy">
         <div class="p-type">אולם אירועים · עסקים</div>
         <h3>בר שחור באולם אירועים</h3>
@@ -641,7 +643,7 @@ footer ul a:hover{color:var(--gold-deep)}
     </article>
 
     <article class="project">
-      <figure class="p-media"><img src="img/p09.jpg" alt="קיר טלוויזיה עם פלטות וסרגלים ופסי תאורת לד אנכיים" loading="lazy"></figure>
+      <figure class="p-media"><img src="img/p09.webp" srcset="img/p09-s.webp 800w, img/p09.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="קיר טלוויזיה עם פלטות וסרגלים ופסי תאורת לד אנכיים" loading="lazy"></figure>
       <div class="p-copy">
         <div class="p-type">קיר טלוויזיה · תאורה</div>
         <h3>קיר עם פסי לד אנכיים</h3>
@@ -652,7 +654,7 @@ footer ul a:hover{color:var(--gold-deep)}
     </article>
 
     <article class="project flip">
-      <figure class="p-media land"><img src="img/p21.jpg" alt="קיר קרניזים בחדר שינה, צבוע כולו בגוון טרקוטה" width="1600" height="900" loading="lazy"></figure>
+      <figure class="p-media land"><img src="img/p21.webp" srcset="img/p21-s.webp 800w, img/p21.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="קיר קרניזים בחדר שינה, צבוע כולו בגוון טרקוטה" width="1600" height="900" loading="lazy"></figure>
       <div class="p-copy">
         <div class="p-type">חדר שינה · קרניזים</div>
         <h3>קיר קרניזים בגוון אחד</h3>
@@ -702,23 +704,23 @@ footer ul a:hover{color:var(--gold-deep)}
       </div>
     </div>
     <div class="grid" id="grid">
-      <figure class="wide" data-tags="bed molding"><img src="img/p22.jpg" alt="קיר קרניזים לבן בחדר שינה, עם מסגרות עליונות ומסגרת תחתונה" loading="lazy"><figcaption>קיר קרניזים לבן</figcaption></figure>
-      <figure class="wide" data-tags="bed molding"><img src="img/p21.jpg" alt="קיר קרניזים בגוון טרקוטה" loading="lazy"><figcaption>קרניזים בגוון טרקוטה</figcaption></figure>
-      <figure class="tall" data-tags="living"><img src="img/p07.jpg" alt="קיר טלוויזיה: סרגלים ופלטות עם פסי ניתוק שחורים" loading="lazy"><figcaption>סרגלים ופלטות עם פסי ניתוק</figcaption></figure>
-      <figure class="tall" data-tags="bed"><img src="img/p08.jpg" alt="חדר שינה מחופה סרגלים מקיר לקיר" loading="lazy"><figcaption>חדר שינה מקיר לקיר</figcaption></figure>
-      <figure class="tall" data-tags="living wood"><img src="img/p19.jpg" alt="עמוד מחופה סרגלי עץ בחלל פתוח" loading="lazy"><figcaption>עמוד מחופה בסרגלי עץ</figcaption></figure>
-      <figure class="tall" data-tags="living"><img src="img/p13.jpg" alt="סלון עם קיר סרגלים מאחורי הטלוויזיה" loading="lazy"><figcaption>סלון בגוון טאופ</figcaption></figure>
-      <figure class="tall" data-tags="living"><img src="img/p10.jpg" alt="קיר סרגלים שחור בסלון" loading="lazy"><figcaption>קיר סרגלים שחור</figcaption></figure>
-      <figure class="tall" data-tags="bed"><img src="img/p04.jpg" alt="חדר מחופה סרגלים ופלטות עם פסי ניתוק" loading="lazy"><figcaption>חדר עם פסי ניתוק</figcaption></figure>
-      <figure class="wide" data-tags="wood light"><img src="img/p15.jpg" alt="סרגלי עץ עם פסי לד באמצע שיפוץ" loading="lazy"><figcaption>סרגלי עץ ולד, באמצע שיפוץ</figcaption></figure>
-      <figure class="tall" data-tags="living wood light"><img src="img/p18.jpg" alt="סרגלי עץ על רקע שחור עם מנורות קיר" loading="lazy"><figcaption>סרגלי עץ ומנורות קיר</figcaption></figure>
-      <figure class="tall" data-tags="living light"><img src="img/p02.jpg" alt="קיר טלוויזיה עם פלטות, סרגלים ותאורה" loading="lazy"><figcaption>קיר טלוויזיה עם תאורה</figcaption></figure>
-      <figure class="tall" data-tags="bed"><img src="img/p06.jpg" alt="חדר שינה עם חיפוי פלטות מסביב לדלתות" loading="lazy"><figcaption>חיפוי מסביב לדלתות</figcaption></figure>
-      <figure class="tall" data-tags="living"><img src="img/p12.jpg" alt="קיר פלטות ענק בסלון עם סרגלים בצדדים" loading="lazy"><figcaption>קיר פלטות ענק</figcaption></figure>
-      <figure class="tall" data-tags="living"><img src="img/p03.jpg" alt="פלטות בגוון חול עם פסי סרגלים" loading="lazy"><figcaption>פלטות בגוון חול</figcaption></figure>
-      <figure class="tall" data-tags="living"><img src="img/p05.jpg" alt="קיר טלוויזיה בגוון שמנת" loading="lazy"><figcaption>קיר טלוויזיה בשמנת</figcaption></figure>
-      <figure class="tall" data-tags="wood"><img src="img/p20.jpg" alt="סרגלי אגוז בזמן ההתקנה" loading="lazy"><figcaption>סרגלי אגוז בהתקנה</figcaption></figure>
-      <figure class="tall" data-tags="bed light"><img src="img/bed-wall-2.jpg" alt="קיר מיטה עם תאורת מסילה" loading="lazy"><figcaption>קיר מיטה עם תאורה</figcaption></figure>
+      <figure class="wide" data-tags="bed molding"><img src="img/p22.webp" srcset="img/p22-s.webp 800w, img/p22.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="קיר קרניזים לבן בחדר שינה, עם מסגרות עליונות ומסגרת תחתונה" loading="lazy"><figcaption>קיר קרניזים לבן</figcaption></figure>
+      <figure class="wide" data-tags="bed molding"><img src="img/p21.webp" srcset="img/p21-s.webp 800w, img/p21.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="קיר קרניזים בגוון טרקוטה" loading="lazy"><figcaption>קרניזים בגוון טרקוטה</figcaption></figure>
+      <figure class="tall" data-tags="living"><img src="img/p07.webp" srcset="img/p07-s.webp 800w, img/p07.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="קיר טלוויזיה: סרגלים ופלטות עם פסי ניתוק שחורים" loading="lazy"><figcaption>סרגלים ופלטות עם פסי ניתוק</figcaption></figure>
+      <figure class="tall" data-tags="bed"><img src="img/p08.webp" srcset="img/p08-s.webp 800w, img/p08.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="חדר שינה מחופה סרגלים מקיר לקיר" loading="lazy"><figcaption>חדר שינה מקיר לקיר</figcaption></figure>
+      <figure class="tall" data-tags="living wood"><img src="img/p19.webp" srcset="img/p19-s.webp 800w, img/p19.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="עמוד מחופה סרגלי עץ בחלל פתוח" loading="lazy"><figcaption>עמוד מחופה בסרגלי עץ</figcaption></figure>
+      <figure class="tall" data-tags="living"><img src="img/p13.webp" srcset="img/p13-s.webp 800w, img/p13.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="סלון עם קיר סרגלים מאחורי הטלוויזיה" loading="lazy"><figcaption>סלון בגוון טאופ</figcaption></figure>
+      <figure class="tall" data-tags="living"><img src="img/p10.webp" srcset="img/p10-s.webp 800w, img/p10.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="קיר סרגלים שחור בסלון" loading="lazy"><figcaption>קיר סרגלים שחור</figcaption></figure>
+      <figure class="tall" data-tags="bed"><img src="img/p04.webp" srcset="img/p04-s.webp 800w, img/p04.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="חדר מחופה סרגלים ופלטות עם פסי ניתוק" loading="lazy"><figcaption>חדר עם פסי ניתוק</figcaption></figure>
+      <figure class="wide" data-tags="wood light"><img src="img/p15.webp" srcset="img/p15-s.webp 800w, img/p15.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="סרגלי עץ עם פסי לד באמצע שיפוץ" loading="lazy"><figcaption>סרגלי עץ ולד, באמצע שיפוץ</figcaption></figure>
+      <figure class="tall" data-tags="living wood light"><img src="img/p18.webp" srcset="img/p18-s.webp 800w, img/p18.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="סרגלי עץ על רקע שחור עם מנורות קיר" loading="lazy"><figcaption>סרגלי עץ ומנורות קיר</figcaption></figure>
+      <figure class="tall" data-tags="living light"><img src="img/p02.webp" srcset="img/p02-s.webp 800w, img/p02.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="קיר טלוויזיה עם פלטות, סרגלים ותאורה" loading="lazy"><figcaption>קיר טלוויזיה עם תאורה</figcaption></figure>
+      <figure class="tall" data-tags="bed"><img src="img/p06.webp" srcset="img/p06-s.webp 800w, img/p06.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="חדר שינה עם חיפוי פלטות מסביב לדלתות" loading="lazy"><figcaption>חיפוי מסביב לדלתות</figcaption></figure>
+      <figure class="tall" data-tags="living"><img src="img/p12.webp" srcset="img/p12-s.webp 800w, img/p12.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="קיר פלטות ענק בסלון עם סרגלים בצדדים" loading="lazy"><figcaption>קיר פלטות ענק</figcaption></figure>
+      <figure class="tall" data-tags="living"><img src="img/p03.webp" srcset="img/p03-s.webp 800w, img/p03.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="פלטות בגוון חול עם פסי סרגלים" loading="lazy"><figcaption>פלטות בגוון חול</figcaption></figure>
+      <figure class="tall" data-tags="living"><img src="img/p05.webp" srcset="img/p05-s.webp 800w, img/p05.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="קיר טלוויזיה בגוון שמנת" loading="lazy"><figcaption>קיר טלוויזיה בשמנת</figcaption></figure>
+      <figure class="tall" data-tags="wood"><img src="img/p20.webp" srcset="img/p20-s.webp 800w, img/p20.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="סרגלי אגוז בזמן ההתקנה" loading="lazy"><figcaption>סרגלי אגוז בהתקנה</figcaption></figure>
+      <figure class="tall" data-tags="bed light"><img src="img/bed-wall-2.webp" srcset="img/bed-wall-2-s.webp 800w, img/bed-wall-2.webp 1400w" sizes="(max-width:760px) 90vw, 45vw" alt="קיר מיטה עם תאורת מסילה" loading="lazy"><figcaption>קיר מיטה עם תאורה</figcaption></figure>
     </div>
   </div>
 </div></section>
@@ -874,7 +876,7 @@ footer ul a:hover{color:var(--gold-deep)}
 </main>
 
 <footer lang="he" dir="rtl"><div class="wrap">
-  <div><img class="logo" src="logo.png?v=3" alt="WallUP IL" width="900" height="240"><p class="muted">WallUP IL, חיפוי קירות: סרגלים מחורצים, פלטות, פסי ניתוק ותאורת לד. ייעוץ, מדידה והתקנה בגוש דן ובמרכז.</p><p class="muted" style="margin-top:10px">טלפון ווואטסאפ: <span dir="ltr">053-619-6048</span></p></div>
+  <div><img class="logo" src="logo.webp?v=4" alt="WallUP IL" width="900" height="240"><p class="muted">WallUP IL, חיפוי קירות: סרגלים מחורצים, פלטות, פסי ניתוק ותאורת לד. ייעוץ, מדידה והתקנה בגוש דן ובמרכז.</p><p class="muted" style="margin-top:10px">טלפון ווואטסאפ: <span dir="ltr">053-619-6048</span></p></div>
   <div><h4>חיפוי</h4><ul><li><a href="#work">תיק עבודות</a></li><li><a href="#materials">חומרים וגוונים</a></li><li><a href="guides/kir-karnizim.html">קיר קרניזים</a></li><li><a href="guides/kir-televizia.html">חיפוי קיר טלוויזיה</a></li><li><a href="guides/delet-nisteret.html">דלת נסתרת בקיר</a></li><li><a href="guides/chipui-kirot-leasakim.html">חיפוי קירות לעסקים</a></li><li><a href="guides/chipui-kirot-lemisradim.html">חיפוי קירות למשרדים</a></li><li><a href="guides/mechir-chipui-kirot.html">כמה עולה חיפוי קיר</a></li><li><a href="guides/machshevon-chipui.html">מחשבון חיפוי</a></li><li><a href="#system">מערכת חיפוי</a></li></ul></div>
   <div><h4>WallUP IL</h4><ul><li><a href="#about">מה זה חיפוי קירות</a></li><li><a href="#process">איך זה עובד</a></li><li><a href="#areas">אזורי שירות</a></li><li><a href="#faq">שאלות נפוצות</a></li><li><a href="#contact">צור קשר</a></li></ul></div>
   <div class="credits"><span>© 2026 WallUP IL · חיפוי קירות · <a href="legal/terms.html">תקנון</a> · <a href="legal/privacy.html">מדיניות פרטיות</a> · <a href="legal/accessibility.html">הצהרת נגישות</a></span><span>כל התמונות באתר הן עבודות של WallUP IL.</span></div>
@@ -896,7 +898,7 @@ footer ul a:hover{color:var(--gold-deep)}
 <a class="fab-form" href="#contact" aria-label="לטופס יצירת קשר"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></a>
 <section class="thanks" id="thanks" lang="he" dir="rtl" hidden aria-labelledby="thxTitle">
   <div class="thx-in">
-    <a href="#top" class="thx-logo"><img src="logo.png?v=3" alt="WallUP IL חיפוי קירות" width="900" height="240"></a>
+    <a href="#top" class="thx-logo"><img src="logo.webp?v=4" alt="WallUP IL חיפוי קירות" width="900" height="240"></a>
     <div class="thx-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
     <h2 id="thxTitle">תודה<span id="thxName"></span>! הפרטים מוכנים</h2>
     <p class="thx-lead">נפתחה לכם הודעת וואטסאפ עם כל הפרטים. נשאר רק ללחוץ שם על "שליחה", ואנחנו חוזרים אליכם עם הערכת מחיר.</p>

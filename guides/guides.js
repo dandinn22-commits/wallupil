@@ -4,16 +4,16 @@
 (function () {
   var WA = "972536196048";
   var PRODUCTS = [
-    { id: "slats", name: "סרגלים מחורצים", img: "../img/p13.jpg",
+    { id: "slats", name: "סרגלים מחורצים", img: "../img/p13-s.webp",
       desc: "קווים אנכיים עם עומק וצל. מתאים לקיר טלוויזיה, קיר מיטה ועמודים.",
       colors: "חול, אלון, אגוז, טאופ, שחור", pieceW: null, pieceH: null },
-    { id: "panels", name: "פלטות עם פסי ניתוק", img: "../img/p12.jpg",
+    { id: "panels", name: "פלטות עם פסי ניתוק", img: "../img/p12-s.webp",
       desc: "משטח גדול ושקט עם קו שחור דק. מתאים לקירות ארוכים בסלון ובמסדרון.",
       colors: "חול, שמנת, אפור, דמוי שיש ובטון", pieceW: null, pieceH: null },
-    { id: "mix", name: "שילוב פלטות וסרגלים", img: "../img/p02.jpg",
+    { id: "mix", name: "שילוב פלטות וסרגלים", img: "../img/p02-s.webp",
       desc: "קיר אדריכלי עם קצב, אפשר עם תאורת לד בין הסרגלים.",
       colors: "לפי בחירה", pieceW: null, pieceH: null },
-    { id: "molding", name: "קיר קרניזים", img: "../img/p21.jpg",
+    { id: "molding", name: "קיר קרניזים", img: "../img/p21-s.webp",
       desc: "מסגרות קלאסיות בולטות, בלבן או צבועות בגוון אחד עם הקיר.",
       colors: "לבן או כל גוון", pieceW: null, pieceH: null, link: "kir-karnizim.html" }
   ];
