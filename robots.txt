@@ -22,4 +22,10 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
+User-agent: meta-webindexer
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
 Sitemap: https://wallupil.com/sitemap.xml
