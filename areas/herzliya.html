@@ -149,6 +149,7 @@ document.querySelectorAll("form.lead").forEach(form=>{
     const f=new FormData(form);
     if(!String(f.get("name")||"").trim()||!String(f.get("phone")||"").trim()){msg.textContent="מלאו שם וטלפון כדי שנוכל לחזור אליכם.";msg.classList.add("err");return}
     if(typeof wuLeadConversion==="function")wuLeadConversion();
+    if(typeof gtag==="function")gtag('event','conversion',{'send_to':'AW-18570166913/RZYlCMOO_dkdEIGF-ZZF','value':1.0,'currency':'ILS'}); /* Google Ads: form only (secondary) */
     const text=["היי WallUp, אשמח להצעת מחיר לחיפוי.","שם: "+f.get("name"),"טלפון: "+f.get("phone"),"עיר: "+form.dataset.city,"איזה קיר: "+f.get("type")].join("\n");
     const url="https://wa.me/972536196048?text="+encodeURIComponent(text);
     const a=document.createElement("a");a.href=url;a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();
